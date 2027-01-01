@@ -1,4 +1,4 @@
-val SbtTypelevel = "0.8.7"
+val SbtTypelevel = "0.8.8"
 
 addSbtPlugin("org.typelevel"      % "sbt-typelevel"                 % SbtTypelevel)
 addSbtPlugin("org.typelevel"      % "sbt-typelevel-site"            % SbtTypelevel)
